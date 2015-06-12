@@ -3,18 +3,18 @@ import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.FileOutputStream;
-import java.io.IOException;
-import java.io.InputStream;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Properties;
-import java.util.concurrent.TimeUnit;
-import com.jcraft.jsch.*;
-import java.awt.*;
-import javax.swing.*;
+   import java.io.IOException;
+   import java.io.InputStream;
+    import java.util.ArrayList;
+    import java.util.List;
+     import java.util.Properties;
+     import java.util.concurrent.TimeUnit;
+     import com.jcraft.jsch.*;
+     import java.awt.*;
+     import javax.swing.*;
  
 
-public class JSSH {
+      public class JSSH {
 	
      private static final String user = "UID"; 
     private static final String password = "Psass";
