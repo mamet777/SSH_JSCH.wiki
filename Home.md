@@ -1,25 +1,25 @@
-import java.util.Scanner;
-import java.io.ByteArrayInputStream;
-import java.io.File;
-import java.io.FileNotFoundException;
-import java.io.FileOutputStream;
-   import java.io.IOException;
-   import java.io.InputStream;
+    import java.util.Scanner;
+    import java.io.ByteArrayInputStream;
+    import java.io.File;
+    import java.io.FileNotFoundException;
+    import java.io.FileOutputStream;
+    import java.io.IOException;
+    import java.io.InputStream;
     import java.util.ArrayList;
     import java.util.List;
-     import java.util.Properties;
-     import java.util.concurrent.TimeUnit;
-     import com.jcraft.jsch.*;
-     import java.awt.*;
-     import javax.swing.*;
+    import java.util.Properties;
+    import java.util.concurrent.TimeUnit;
+    import com.jcraft.jsch.*;
+    import java.awt.*;
+    import javax.swing.*;
  
 
       public class JSSH {
 	
      private static final String user = "UID"; 
-    private static final String password = "Psass";
+     private static final String password = "Psass";
 
-    public static void main(String args[]) throws JSchException, InterruptedException, IOException {
+     public static void main(String args[]) throws JSchException, InterruptedException, IOException {
     	JSSH jssh = new JSSH();
     	final Iterable<String> commands = jssh.listOfCommand();
 
@@ -86,11 +86,11 @@ import java.io.FileOutputStream;
     	}
     }
 
-private static Properties getProperties() {
+    private static Properties getProperties() {
     Properties properties = new Properties();
     properties.put("StrictHostKeyChecking", "no");
     return properties;
-}
+    }
 
 
     private String[] listOfCommand() throws IOException {
